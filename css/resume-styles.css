@@ -1,0 +1,30 @@
+.tools,
+.tools-icon {
+    filter: invert(48%) sepia(12%) saturate(339%) hue-rotate(167deg) brightness(91%) contrast(89%);
+}
+
+.tools-icon {
+    color: #6c8a9c;
+}
+
+.social-icons .social-icon {
+    vertical-align: middle;
+}
+
+.social-icons .social-icon.resume-download {
+    width: auto;
+    padding: 0 1.5rem;
+    gap: 0.6rem;
+    border-radius: 1.75rem;
+    font-size: 1rem;
+    font-family: 'Saira Extra Condensed', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    text-decoration: none;
+    line-height: 1;
+}
+
+.social-icons .social-icon.resume-download i {
+    font-size: 1.25rem;
+}
