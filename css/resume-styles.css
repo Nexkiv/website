@@ -28,3 +28,151 @@
 .social-icons .social-icon.resume-download i {
     font-size: 1.25rem;
 }
+/* Inline code: Bootstrap's default pink (#d63384) is too loud against the
+   theme's grey/slate palette. Match the tools-icon slate instead. */
+code {
+    color: #52708a;
+    background-color: rgba(82, 112, 138, 0.08);
+    padding: 0.1em 0.35em;
+    border-radius: 0.25rem;
+    font-size: 0.9em;
+}
+
+/* ── Site voice ───────────────────────────────────────────────────────────
+   The PDF resume carries outcomes. This page carries reasoning — the thing
+   a one-page document structurally cannot hold. Everything below supports
+   that split, and stays quiet so the one loud element can be the "call". */
+
+.eyebrow {
+    font-family: 'Saira Extra Condensed', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    font-size: 0.82rem;
+    color: #8a97a3;
+    margin-bottom: 0.35rem;
+}
+
+.lede {
+    font-size: 1.15rem;
+    line-height: 1.7;
+    max-width: 46rem;
+}
+
+.entry {
+    padding-bottom: 2.25rem;
+    margin-bottom: 2.25rem;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.entry:last-child {
+    padding-bottom: 0;
+    margin-bottom: 0;
+    border-bottom: 0;
+}
+
+.entry-meta {
+    font-family: 'Saira Extra Condensed', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: #6c757d;
+    white-space: nowrap;
+}
+
+.entry p {
+    max-width: 46rem;
+}
+
+/* The signature: a decision, its constraint, and the call made. */
+.call {
+    border-left: 3px solid #52708a;
+    background: rgba(82, 112, 138, 0.055);
+    padding: 0.85rem 1.15rem;
+    margin: 1.15rem 0 0;
+    max-width: 46rem;
+}
+
+.call + .call {
+    margin-top: 0.6rem;
+}
+
+.call-label {
+    font-family: 'Saira Extra Condensed', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    font-size: 0.78rem;
+    color: #52708a;
+    display: block;
+    margin-bottom: 0.2rem;
+}
+
+.call p {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* Merged-PR evidence. Verifiable links, not statistics. */
+.ledger {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+    max-width: 46rem;
+}
+
+.ledger li {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.15rem 0.85rem;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #f1f3f5;
+}
+
+.ledger li:last-child { border-bottom: 0; }
+
+.ledger .pr {
+    font-family: 'Saira Extra Condensed', sans-serif;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    min-width: 3.5rem;
+}
+
+.ledger .what { flex: 1 1 18rem; }
+
+.ledger .diff {
+    color: #8a97a3;
+    font-size: 0.88rem;
+    white-space: nowrap;
+}
+
+/* Toolkit: grouped by what it's for, not by proficiency tier. */
+.toolkit-group { margin-bottom: 1.4rem; }
+.toolkit-group:last-child { margin-bottom: 0; }
+.toolkit-group p { margin-bottom: 0; max-width: 46rem; }
+
+@media (max-width: 575.98px) {
+    .lede { font-size: 1.05rem; }
+    .call { padding: 0.7rem 0.9rem; }
+}
+
+/* Bulleted detail inside an entry — tighter and quieter than the browser default. */
+.resume-section-content ul.entry-detail {
+    padding-left: 1.1rem;
+    margin-bottom: 0;
+    max-width: 46rem;
+}
+
+/* When prose follows the list, it needs air; when the list ends the entry, it does not. */
+.resume-section-content ul.entry-detail:not(:last-child) {
+    margin-bottom: 1.15rem;
+}
+
+.resume-section-content ul.entry-detail li {
+    margin-bottom: 0.45rem;
+}
+
+.resume-section-content ul.entry-detail li:last-child {
+    margin-bottom: 0;
+}
